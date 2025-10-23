@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <br><br>
+    <form>
+        <fieldset>
+            <legend>Display Products</legend>
+            <a href="{{url_for('products.display')}}">Display Products</a>
+        </fieldset>
+    </form>
+
+    <br><br>
+
+    <form>
+        <fieldset>
+            <legend>Display Orders</legend>
+            <a href="{{url_for('orders.display')}}">Display Orders</a>
+        </fieldset>
+    </form>
+
+    <br><br>
+
+    <form action="{{url_for('products.add_product')}}" method="post">
+        <fieldset>
+            <legend>Add Products</legend>
+            <table cellspacing="10" cellpadding="5">
+                <tr>
+                    <td>Name</td>
+                    <td><input type="text" name="name"></td>
+                </tr>
+                <tr>
+                    <td>Price</td>
+                    <td><input type="number" name="price"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><center><input type="submit" value="Add Products"></center></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+
+    <br><br>
+
+    <form action="{{url_for('orders.add_order')}}" method="post">
+        <fieldset>
+            <legend>Add Orders</legend>
+            <table cellspacing="10" cellpadding="5">
+                <tr>
+                    <td>Product ID</td>
+                    <td><input type="number" name="pid"></td>
+                </tr>
+                <tr>
+                    <td>Quantity</td>
+                    <td><input type="number" name="quantity"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><center><input type="submit" value="Add Orders"></center></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
